@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T12:27:29.959179+00:00",
+  "updated_at": "2026-11-29T23:20:16.463939+00:00",
   "boards": [
     {
       "ats": "personio",
@@ -3856,6 +3856,38 @@
       "name": "zoox",
       "category": "discovered",
       "found_at": "2026-11-28T12:13:38.400078+00:00"
+    },
+    {
+      "ats": "workable",
+      "token": "datavisor-jobs",
+      "url": "https://apply.workable.com/datavisor-jobs/",
+      "name": "datavisor-jobs",
+      "category": "discovered",
+      "found_at": "2026-11-29T23:20:16.463871+00:00"
+    },
+    {
+      "ats": "workable",
+      "token": "eluvio",
+      "url": "https://apply.workable.com/eluvio/",
+      "name": "eluvio",
+      "category": "discovered",
+      "found_at": "2026-11-29T23:20:16.463881+00:00"
+    },
+    {
+      "ats": "rippling",
+      "token": "rapidratings",
+      "url": "https://ats.rippling.com/rapidratings/jobs",
+      "name": "rapidratings",
+      "category": "discovered",
+      "found_at": "2026-11-29T23:20:16.463901+00:00"
+    },
+    {
+      "ats": "ashby",
+      "token": "eneba",
+      "url": "https://jobs.ashbyhq.com/eneba",
+      "name": "eneba",
+      "category": "discovered",
+      "found_at": "2026-11-29T23:20:16.463910+00:00"
     }
   ]
 }
