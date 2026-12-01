@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T16:24:55.016472+00:00",
+  "updated_at": "2026-12-01T23:22:01.712162+00:00",
   "ids": [
     "amazon:amazon:10554652",
     "amazon:amazon:10554669",
@@ -41,10 +41,13 @@
     "ejobs:ejobs:99260780",
     "ejobs:ejobs:99263649",
     "ejobs:ejobs:99270453",
+    "ejobs:ejobs:99285604",
+    "ejobs:ejobs:99285650",
     "fp:03c06865575d7de0",
     "fp:06064c3702f9bf9b",
     "fp:0847bcff1222be73",
     "fp:0b6addde4d74ce3a",
+    "fp:0d6bfd084def7693",
     "fp:0d9185efa820d79a",
     "fp:0e06d5857106bf43",
     "fp:0f8609bc849a0f9f",
@@ -96,6 +99,7 @@
     "fp:584cc8246c992aa5",
     "fp:585e901a2867319b",
     "fp:58d2ec67b46e4c7a",
+    "fp:58d5ab8c47c05e9d",
     "fp:59a4fe218e8c10f8",
     "fp:5ab1791302053f74",
     "fp:5b50ad02c9371b74",
