@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T09:17:57.321331+00:00",
+  "updated_at": "2026-12-04T19:54:05.487770+00:00",
   "boards": [
     {
       "ats": "personio",
@@ -3960,6 +3960,14 @@
       "name": "theodo",
       "category": "discovered",
       "found_at": "2026-12-04T09:17:57.321292+00:00"
+    },
+    {
+      "ats": "lever",
+      "token": "Coda",
+      "url": "https://jobs.lever.co/Coda",
+      "name": "Coda",
+      "category": "discovered",
+      "found_at": "2026-12-04T19:54:05.487710+00:00"
     }
   ]
 }
