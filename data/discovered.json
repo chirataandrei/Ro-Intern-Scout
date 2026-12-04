@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T13:45:40.245790+00:00",
+  "updated_at": "2026-12-04T09:17:57.321331+00:00",
   "boards": [
     {
       "ats": "personio",
@@ -3888,6 +3888,78 @@
       "name": "eneba",
       "category": "discovered",
       "found_at": "2026-11-29T23:20:16.463910+00:00"
+    },
+    {
+      "ats": "personio",
+      "token": "fairphone",
+      "url": "https://fairphone.jobs.personio.com/",
+      "name": "fairphone",
+      "category": "discovered",
+      "found_at": "2026-12-04T09:17:57.321229+00:00"
+    },
+    {
+      "ats": "rippling",
+      "token": "fiscalnote",
+      "url": "https://ats.rippling.com/fiscalnote/jobs",
+      "name": "fiscalnote",
+      "category": "discovered",
+      "found_at": "2026-12-04T09:17:57.321253+00:00"
+    },
+    {
+      "ats": "greenhouse",
+      "token": "kronosresearch",
+      "url": "https://job-boards.greenhouse.io/kronosresearch",
+      "name": "kronosresearch",
+      "category": "discovered",
+      "found_at": "2026-12-04T09:17:57.321271+00:00"
+    },
+    {
+      "ats": "ashby",
+      "token": "focused",
+      "url": "https://jobs.ashbyhq.com/focused",
+      "name": "focused",
+      "category": "discovered",
+      "found_at": "2026-12-04T09:17:57.321278+00:00"
+    },
+    {
+      "ats": "ashby",
+      "token": "onhires",
+      "url": "https://jobs.ashbyhq.com/onhires",
+      "name": "onhires",
+      "category": "discovered",
+      "found_at": "2026-12-04T09:17:57.321280+00:00"
+    },
+    {
+      "ats": "lever",
+      "token": "valiantys",
+      "url": "https://jobs.lever.co/valiantys",
+      "name": "valiantys",
+      "category": "discovered",
+      "found_at": "2026-12-04T09:17:57.321286+00:00"
+    },
+    {
+      "ats": "lever",
+      "token": "csit",
+      "url": "https://jobs.lever.co/csit",
+      "name": "csit",
+      "category": "discovered",
+      "found_at": "2026-12-04T09:17:57.321288+00:00"
+    },
+    {
+      "ats": "lever",
+      "token": "hopeservices",
+      "url": "https://jobs.lever.co/hopeservices",
+      "name": "hopeservices",
+      "category": "discovered",
+      "found_at": "2026-12-04T09:17:57.321290+00:00"
+    },
+    {
+      "ats": "lever",
+      "token": "theodo",
+      "url": "https://jobs.lever.co/theodo",
+      "name": "theodo",
+      "category": "discovered",
+      "found_at": "2026-12-04T09:17:57.321292+00:00"
     }
   ]
 }
