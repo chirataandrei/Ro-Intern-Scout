@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T12:31:27.586132+00:00",
+  "updated_at": "2026-12-05T23:26:45.207869+00:00",
   "boards": [
     {
       "ats": "personio",
@@ -3968,6 +3968,38 @@
       "name": "Coda",
       "category": "discovered",
       "found_at": "2026-12-04T19:54:05.487710+00:00"
+    },
+    {
+      "ats": "lever",
+      "token": "spotify",
+      "url": "https://jobs.lever.co/spotify",
+      "name": "spotify",
+      "category": "discovered",
+      "found_at": "2026-12-05T23:26:45.207801+00:00"
+    },
+    {
+      "ats": "ashby",
+      "token": "wayflyer",
+      "url": "https://jobs.ashbyhq.com/wayflyer",
+      "name": "wayflyer",
+      "category": "discovered",
+      "found_at": "2026-12-05T23:26:45.207817+00:00"
+    },
+    {
+      "ats": "workable",
+      "token": "cepra-landscape-1",
+      "url": "https://apply.workable.com/cepra-landscape-1/",
+      "name": "cepra-landscape-1",
+      "category": "discovered",
+      "found_at": "2026-12-05T23:26:45.207825+00:00"
+    },
+    {
+      "ats": "workable",
+      "token": "tarte-inc",
+      "url": "https://apply.workable.com/tarte-inc/",
+      "name": "tarte-inc",
+      "category": "discovered",
+      "found_at": "2026-12-05T23:26:45.207829+00:00"
     }
   ]
 }
