@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T23:26:45.207869+00:00",
+  "updated_at": "2026-12-06T12:28:09.786344+00:00",
   "boards": [
     {
       "ats": "personio",
@@ -4000,6 +4000,30 @@
       "name": "tarte-inc",
       "category": "discovered",
       "found_at": "2026-12-05T23:26:45.207829+00:00"
+    },
+    {
+      "ats": "breezy",
+      "token": "icmec",
+      "url": "https://icmec.breezy.hr/",
+      "name": "icmec",
+      "category": "discovered",
+      "found_at": "2026-12-06T12:28:09.786256+00:00"
+    },
+    {
+      "ats": "workable",
+      "token": "g-20-advisors-ag",
+      "url": "https://apply.workable.com/g-20-advisors-ag/",
+      "name": "g-20-advisors-ag",
+      "category": "discovered",
+      "found_at": "2026-12-06T12:28:09.786300+00:00"
+    },
+    {
+      "ats": "lever",
+      "token": "woven-by-toyota",
+      "url": "https://jobs.lever.co/woven-by-toyota",
+      "name": "woven-by-toyota",
+      "category": "discovered",
+      "found_at": "2026-12-06T12:28:09.786308+00:00"
     }
   ]
 }
