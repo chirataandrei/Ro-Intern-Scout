@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T23:36:53.047925+00:00",
+  "updated_at": "2026-12-07T14:03:35.515376+00:00",
   "items": [
     {
       "jobId": "2991696",
@@ -39,7 +39,7 @@
       "companyStageLabel": "Scale Stage",
       "recentlyFunded": false,
       "hasTopInvestors": true,
-      "growingFast": true,
+      "growingFast": false,
       "activelyHiring": true,
       "topResponder": false,
       "quickResponder": false,
@@ -54,8 +54,7 @@
         "B2B",
         "Scale Stage",
         "Top Investors",
-        "Valuation $1B+",
-        "Growing fast"
+        "Valuation $1B+"
       ],
       "enrichmentStatus": null,
       "enrichmentAttempts": null,
@@ -101,7 +100,7 @@
       "recruitingContact": null,
       "sourcePageUrl": "https://wellfound.com/role/l/software-engineer/romania",
       "sourcePageIndex": 1,
-      "scrapedAt": "2026-12-06T23:36:41.218Z",
+      "scrapedAt": "2026-12-07T14:03:28.359Z",
       "query_id": "wellfound"
     },
     {
@@ -200,7 +199,7 @@
       "recruitingContact": null,
       "sourcePageUrl": "https://wellfound.com/role/l/software-engineer/romania",
       "sourcePageIndex": 1,
-      "scrapedAt": "2026-12-06T23:36:41.218Z",
+      "scrapedAt": "2026-12-07T14:03:28.359Z",
       "query_id": "wellfound"
     },
     {
@@ -302,7 +301,7 @@
       "recruitingContact": null,
       "sourcePageUrl": "https://wellfound.com/role/l/software-engineer/romania",
       "sourcePageIndex": 1,
-      "scrapedAt": "2026-12-06T23:36:41.218Z",
+      "scrapedAt": "2026-12-07T14:03:28.359Z",
       "query_id": "wellfound"
     },
     {
@@ -405,7 +404,7 @@
       "recruitingContact": null,
       "sourcePageUrl": "https://wellfound.com/role/l/software-engineer/romania",
       "sourcePageIndex": 1,
-      "scrapedAt": "2026-12-06T23:36:41.218Z",
+      "scrapedAt": "2026-12-07T14:03:28.359Z",
       "freePlanNote": "Some fields in this row are partly hidden on the free Apify plan. Any paid Apify plan shows every field in full.",
       "query_id": "wellfound"
     },
@@ -509,7 +508,7 @@
       "recruitingContact": null,
       "sourcePageUrl": "https://wellfound.com/role/l/software-engineer/romania",
       "sourcePageIndex": 1,
-      "scrapedAt": "2026-12-06T23:36:41.218Z",
+      "scrapedAt": "2026-12-07T14:03:28.359Z",
       "freePlanNote": "Some fields in this row are partly hidden on the free Apify plan. Any paid Apify plan shows every field in full.",
       "query_id": "wellfound"
     }
