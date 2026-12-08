@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T14:03:24.036452+00:00",
+  "updated_at": "2026-12-08T05:48:31.157759+00:00",
   "boards": [
     {
       "ats": "personio",
@@ -4032,6 +4032,22 @@
       "name": "pixlrgroup",
       "category": "discovered",
       "found_at": "2026-12-07T14:03:24.036411+00:00"
+    },
+    {
+      "ats": "rippling",
+      "token": "novacap",
+      "url": "https://ats.rippling.com/novacap/jobs",
+      "name": "novacap",
+      "category": "discovered",
+      "found_at": "2026-12-08T05:48:31.157723+00:00"
+    },
+    {
+      "ats": "rippling",
+      "token": "es-419",
+      "url": "https://ats.rippling.com/es-419/jobs",
+      "name": "es-419",
+      "category": "discovered",
+      "found_at": "2026-12-08T05:48:31.157733+00:00"
     }
   ]
 }
