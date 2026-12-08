@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T05:48:31.157759+00:00",
+  "updated_at": "2026-12-08T22:36:01.762577+00:00",
   "boards": [
     {
       "ats": "personio",
@@ -4048,6 +4048,46 @@
       "name": "es-419",
       "category": "discovered",
       "found_at": "2026-12-08T05:48:31.157733+00:00"
+    },
+    {
+      "ats": "breezy",
+      "token": "city-of-blue-springs",
+      "url": "https://city-of-blue-springs.breezy.hr/",
+      "name": "city-of-blue-springs",
+      "category": "discovered",
+      "found_at": "2026-12-08T22:36:01.762524+00:00"
+    },
+    {
+      "ats": "ashby",
+      "token": "cohere",
+      "url": "https://jobs.ashbyhq.com/cohere",
+      "name": "cohere",
+      "category": "discovered",
+      "found_at": "2026-12-08T22:36:01.762535+00:00"
+    },
+    {
+      "ats": "workable",
+      "token": "ayana",
+      "url": "https://apply.workable.com/ayana/",
+      "name": "ayana",
+      "category": "discovered",
+      "found_at": "2026-12-08T22:36:01.762548+00:00"
+    },
+    {
+      "ats": "workable",
+      "token": "bpcm",
+      "url": "https://apply.workable.com/bpcm/",
+      "name": "bpcm",
+      "category": "discovered",
+      "found_at": "2026-12-08T22:36:01.762550+00:00"
+    },
+    {
+      "ats": "workable",
+      "token": "catholic-charities-archdiocese-of-new-york",
+      "url": "https://apply.workable.com/catholic-charities-archdiocese-of-new-york/",
+      "name": "catholic-charities-archdiocese-of-new-york",
+      "category": "discovered",
+      "found_at": "2026-12-08T22:36:01.762552+00:00"
     }
   ]
 }
