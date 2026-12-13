@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T04:29:20.951284+00:00",
+  "updated_at": "2026-12-13T03:12:08.251007+00:00",
   "boards": [
     {
       "ats": "personio",
@@ -4224,6 +4224,22 @@
       "name": "rentokil-initial",
       "category": "discovered",
       "found_at": "2026-12-12T04:29:20.951238+00:00"
+    },
+    {
+      "ats": "workable",
+      "token": "bswarena",
+      "url": "https://apply.workable.com/bswarena/",
+      "name": "bswarena",
+      "category": "discovered",
+      "found_at": "2026-12-13T03:12:08.250948+00:00"
+    },
+    {
+      "ats": "greenhouse",
+      "token": "precisionmedicinegroup",
+      "url": "https://job-boards.greenhouse.io/precisionmedicinegroup",
+      "name": "precisionmedicinegroup",
+      "category": "discovered",
+      "found_at": "2026-12-13T03:12:08.250982+00:00"
     }
   ]
 }
