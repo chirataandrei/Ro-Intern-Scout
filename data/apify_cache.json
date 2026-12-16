@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T23:40:36.234895+00:00",
+  "updated_at": "2026-12-16T14:44:41.057666+00:00",
   "items": [
     {
       "jobId": "2991696",
@@ -39,7 +39,7 @@
       "companyStageLabel": "Scale Stage",
       "recentlyFunded": false,
       "hasTopInvestors": true,
-      "growingFast": true,
+      "growingFast": false,
       "activelyHiring": true,
       "topResponder": false,
       "quickResponder": false,
@@ -54,8 +54,7 @@
         "B2B",
         "Scale Stage",
         "Top Investors",
-        "Valuation $1B+",
-        "Growing fast"
+        "Valuation $1B+"
       ],
       "enrichmentStatus": null,
       "enrichmentAttempts": null,
@@ -101,7 +100,7 @@
       "recruitingContact": null,
       "sourcePageUrl": "https://wellfound.com/role/l/software-engineer/romania",
       "sourcePageIndex": 1,
-      "scrapedAt": "2026-12-15T23:40:27.980Z",
+      "scrapedAt": "2026-12-16T14:44:35.198Z",
       "query_id": "wellfound"
     },
     {
@@ -205,7 +204,7 @@
       "recruitingContact": null,
       "sourcePageUrl": "https://wellfound.com/role/l/software-engineer/romania",
       "sourcePageIndex": 1,
-      "scrapedAt": "2026-12-15T23:40:27.980Z",
+      "scrapedAt": "2026-12-16T14:44:35.198Z",
       "query_id": "wellfound"
     },
     {
@@ -304,7 +303,7 @@
       "recruitingContact": null,
       "sourcePageUrl": "https://wellfound.com/role/l/software-engineer/romania",
       "sourcePageIndex": 1,
-      "scrapedAt": "2026-12-15T23:40:27.980Z",
+      "scrapedAt": "2026-12-16T14:44:35.198Z",
       "query_id": "wellfound"
     },
     {
@@ -407,7 +406,7 @@
       "recruitingContact": null,
       "sourcePageUrl": "https://wellfound.com/role/l/software-engineer/romania",
       "sourcePageIndex": 1,
-      "scrapedAt": "2026-12-15T23:40:27.980Z",
+      "scrapedAt": "2026-12-16T14:44:35.198Z",
       "query_id": "wellfound"
     }
   ]
