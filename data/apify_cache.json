@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:20:06.386979+00:00",
+  "updated_at": "2026-12-17T17:17:32.203252+00:00",
   "items": [
     {
       "jobId": "2991696",
@@ -100,7 +100,7 @@
       "recruitingContact": null,
       "sourcePageUrl": "https://wellfound.com/role/l/software-engineer/romania",
       "sourcePageIndex": 1,
-      "scrapedAt": "2026-12-17T10:20:00.093Z",
+      "scrapedAt": "2026-12-17T17:17:27.048Z",
       "query_id": "wellfound"
     },
     {
@@ -204,7 +204,7 @@
       "recruitingContact": null,
       "sourcePageUrl": "https://wellfound.com/role/l/software-engineer/romania",
       "sourcePageIndex": 1,
-      "scrapedAt": "2026-12-17T10:20:00.093Z",
+      "scrapedAt": "2026-12-17T17:17:27.048Z",
       "query_id": "wellfound"
     },
     {
@@ -303,7 +303,7 @@
       "recruitingContact": null,
       "sourcePageUrl": "https://wellfound.com/role/l/software-engineer/romania",
       "sourcePageIndex": 1,
-      "scrapedAt": "2026-12-17T10:20:00.093Z",
+      "scrapedAt": "2026-12-17T17:17:27.048Z",
       "query_id": "wellfound"
     },
     {
@@ -406,7 +406,7 @@
       "recruitingContact": null,
       "sourcePageUrl": "https://wellfound.com/role/l/software-engineer/romania",
       "sourcePageIndex": 1,
-      "scrapedAt": "2026-12-17T10:20:00.093Z",
+      "scrapedAt": "2026-12-17T17:17:27.048Z",
       "query_id": "wellfound"
     }
   ]
