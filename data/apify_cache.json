@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:05:54.542405+00:00",
+  "updated_at": "2026-12-30T11:11:03.020148+00:00",
   "items": [
     {
       "jobId": "2991696",
@@ -100,7 +100,7 @@
       "recruitingContact": null,
       "sourcePageUrl": "https://wellfound.com/role/l/software-engineer/romania",
       "sourcePageIndex": 1,
-      "scrapedAt": "2026-12-29T19:05:47.591Z",
+      "scrapedAt": "2026-12-30T11:10:57.205Z",
       "query_id": "wellfound"
     },
     {
@@ -154,8 +154,8 @@
       "goodWorkLifeBalance": false,
       "allBadgeLabels": [
         "Actively Hiring",
-        "Top 5% of responders",
-        "Responds within a few days",
+        "Top 10% of responders",
+        "Responds within a week",
         "B2B",
         "Growth Stage",
         "Top Investors"
@@ -204,7 +204,7 @@
       "recruitingContact": null,
       "sourcePageUrl": "https://wellfound.com/role/l/software-engineer/romania",
       "sourcePageIndex": 1,
-      "scrapedAt": "2026-12-29T19:05:47.591Z",
+      "scrapedAt": "2026-12-30T11:10:57.205Z",
       "query_id": "wellfound"
     },
     {
@@ -303,7 +303,7 @@
       "recruitingContact": null,
       "sourcePageUrl": "https://wellfound.com/role/l/software-engineer/romania",
       "sourcePageIndex": 1,
-      "scrapedAt": "2026-12-29T19:05:47.591Z",
+      "scrapedAt": "2026-12-30T11:10:57.205Z",
       "query_id": "wellfound"
     },
     {
@@ -406,7 +406,7 @@
       "recruitingContact": null,
       "sourcePageUrl": "https://wellfound.com/role/l/software-engineer/romania",
       "sourcePageIndex": 1,
-      "scrapedAt": "2026-12-29T19:05:47.591Z",
+      "scrapedAt": "2026-12-30T11:10:57.205Z",
       "query_id": "wellfound"
     }
   ]
